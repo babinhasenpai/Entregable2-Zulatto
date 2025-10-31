@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Auriculares Bluetooth",
+    "precio": 25000,
+    "imagen": "https://picsum.photos/300?random=1"
+  },
+  {
+    "id": 2,
+    "nombre": "Teclado Mecánico RGB",
+    "precio": 42000,
+    "imagen": "https://picsum.photos/300?random=2"
+  },
+  {
+    "id": 3,
+    "nombre": "Mouse Gamer",
+    "precio": 15000,
+    "imagen": "https://picsum.photos/300?random=3"
+  },
+  {
+    "id": 4,
+    "nombre": "Monitor 27'' 144Hz",
+    "precio": 120000,
+    "imagen": "https://picsum.photos/300?random=4"
+  }
+]

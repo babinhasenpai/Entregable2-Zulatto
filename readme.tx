@@ -1,0 +1,11 @@
+Proyecto Final Coderhouse — Ecommerce Simulado  
+Autor: Gonzalo Zulatto  
+
+---
+
+Este proyecto es un pequeño simulador de ecommerce hecho con HTML, CSS y JavaScript.  
+Permite ver productos, agregarlos al carrito, calcular el total con envío y descuento, y guardar el carrito con localStorage.  
+La idea fue practicar DOM, eventos, asincronía y logica de negocio de forma simple pero completa.  
+
+Quiero agradecer a los profes y tutores de Coderhouse por toda la paciencia y buena onda durante el curso ! 
+
